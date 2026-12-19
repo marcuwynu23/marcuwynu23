@@ -417,7 +417,6 @@ If you find my open-source work useful, donations help me keep building and shar
 - **Project support** — help with my open-source projects
 - **Tool questions** — usage and troubleshooting for my tools
 - **Ideas & collaboration** — genuine collaboration proposals welcome
-- **Freelance / Startup support** — DevOps automation: CI/CD, resource provisioning, and tool/CLI building
 
 > **Before emailing:** please use a clear subject such as `[Support] ...` or `[Inquiry] ...`, briefly introduce yourself, and describe the project and what you need. I don't monitor the spam folder, so a plain-text first email without bulk attachments/links helps ensure I see it. If there's no reply in 3–5 days, please resend — your first email may have been filtered.
 
