@@ -1,9 +1,9 @@
 ![banner](./banner.svg)
 [![committers.top badge](https://user-badge.committers.top/philippines_private/marcuwynu23.svg)](https://user-badge.committers.top/philippines_private/marcuwynu23)
 
-Hi! I'm **Mark Wayne Menorca** — a DevOps Engineer with a background in Software Engineering. I build **developer tools** and **developer platforms**, and I maintain open-source projects around automation, security, and everyday dev workflows.
+Hi! I'm **Mark Wayne Menorca** — a DevOps Engineer with a background in Software Engineering. I build **developer tools** and **developer platforms**, and I maintain open-source projects around automation, security, and everyday developer workflows.
 
-I also love documentation — writing articles, case studies, and cheatsheets — and enjoy experimenting with proof-of-concept projects. I'm more of an R&D person — 7 years of open-source experimentation and deeply understanding concepts, with skills that are much needed in R&D teams.
+I also love documentation — writing articles, case studies, and cheatsheets — and enjoy experimenting with proof-of-concept projects. I'm more of an R&D person — 7 years of open-source experimentation and understanding concepts, with skills that are much needed in R&D teams.
 
 My learning strategy is building concepts by creating my own version of a technology — that's how I grasp the fundamentals and core.
 
