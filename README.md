@@ -221,6 +221,27 @@ Tools I've built out of real problems I ran into — CLIs, libraries, and utilit
 
 ---
 
+### Point of Concepts Collections
+
+<table>
+  <thead>
+    <tr>
+      <th>Title</th>
+      <th>Description</th>
+      <th>Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>PoC Collections</td>
+      <td>Proof-of-concept projects and prototypes for exploring ideas and techniques across DevOps, Linux, Kubernetes, and more</td>
+      <td><a href="https://github.com/marcuwynu23?tab=repositories&q=poc">View</a></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
 ### Software Engineering Concepts
 
 <table>
@@ -354,6 +375,27 @@ Tools I've built out of real problems I ran into — CLIs, libraries, and utilit
       <td>Project Templates</td>
       <td>Boilerplates to remove setup friction so you can ship faster</td>
       <td><a href="https://github.com/marcuwynu23?tab=repositories&q=&type=template">View</a></td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+### Writing & Knowledge Base
+
+<table>
+  <thead>
+    <tr>
+      <th>Title</th>
+      <th>Description</th>
+      <th>Link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gremoire</td>
+      <td>Public knowledge base with articles, case studies, documentation, and cheatsheets</td>
+      <td><a href="https://gremoire.iammwhobuild.space">View</a></td>
     </tr>
   </tbody>
 </table>
